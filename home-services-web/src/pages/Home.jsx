@@ -2,19 +2,19 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { supabase } from '../lib/supabase'
 import { useCart } from '../context/CartContext'
-import { 
-  Sparkles, 
-  Search, 
-  Clock, 
-  Check, 
-  Plus, 
-  ShieldCheck, 
-  Percent, 
-  Camera, 
-  PaintBrush, 
-  Wrench, 
-  Home as HomeIcon, 
-  Trash2 
+import {
+  Sparkles,
+  Search,
+  Clock,
+  Check,
+  Plus,
+  ShieldCheck,
+  Percent,
+  Camera,
+  Paintbrush,
+  Wrench,
+  Home as HomeIcon,
+  Trash2,
 } from 'lucide-react'
 
 // Icon mapping based on slugs
@@ -22,7 +22,7 @@ const CATEGORY_ICONS = {
   'bathroom-cleaning': Trash2,
   'home-cleaning': HomeIcon,
   'appliance-repair': Wrench,
-  'home-painting': PaintBrush,
+  'home-painting': Paintbrush,
   'cctv-services': Camera,
 }
 
